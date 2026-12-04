@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reily Repai Maringai | Head of Procurement</title>
+<meta name="description" content="Reily Repai Maringai — Head of Procurement and Quantity Surveyor based in Kuala Lumpur, Malaysia.">
+<style>
+  :root {
+    --ink: #1c2430;
+    --muted: #5b6573;
+    --line: #e3e6ea;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --accent: #0f4c5c;
+    --accent-soft: #e6f0f2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Header */
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 56px 24px 48px;
+  }
+  .header-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+  .monogram {
+    width: 96px; height: 96px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.6);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 34px; font-weight: 600; letter-spacing: 1px;
+    flex-shrink: 0;
+  }
+  header h1 { font-size: 36px; font-weight: 700; line-height: 1.2; }
+  header .role { font-size: 18px; opacity: 0.92; margin-top: 4px; }
+  header .loc { font-size: 15px; opacity: 0.75; margin-top: 6px; }
+  .header-links { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .header-links a {
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+  }
+  .header-links a:hover { background: rgba(255,255,255,0.12); text-decoration: none; }
+
+  /* Layout */
+  main {
+    max-width: 1040px;
+    margin: -24px auto 48px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 28px;
+  }
+  aside .card + .card, .content .card + .card { margin-top: 24px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  p + p { margin-top: 12px; }
+
+  /* Sidebar lists */
+  .list-plain { list-style: none; }
+  .list-plain li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .list-plain li:last-child { border-bottom: none; padding-bottom: 0; }
+  .list-plain li:first-child { padding-top: 0; }
+  .item-title { font-weight: 600; font-size: 15px; }
+  .item-sub { color: var(--muted); font-size: 14px; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags span {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+
+  /* Experience timeline */
+  .job { position: relative; padding-left: 22px; padding-bottom: 26px; border-left: 2px solid var(--line); }
+  .job:last-child { padding-bottom: 0; }
+  .job::before {
+    content: "";
+    position: absolute; left: -7px; top: 6px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--card); border: 2px solid var(--accent);
+  }
+  .job.current::before { background: var(--accent); }
+  .job-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .job h3 { font-size: 17px; font-weight: 650; }
+  .job .org { color: var(--muted); font-size: 15px; }
+  .job .dates { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .job ul { margin: 10px 0 0 18px; }
+  .job li { margin-top: 4px; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 0 24px 40px;
+  }
+
+  @media (max-width: 820px) {
+    main { grid-template-columns: 1fr; }
+    aside { order: 2; }
+    header { padding: 40px 20px 44px; }
+    header h1 { font-size: 28px; }
+  }
+
+  @media print {
+    body { background: #fff; font-size: 12pt; }
+    header { background: #fff; color: var(--ink); padding: 0 0 16px; border-bottom: 2px solid var(--accent); }
+    .monogram { border-color: var(--accent); color: var(--accent); }
+    .header-links a { color: var(--ink); border-color: var(--line); }
+    main { margin: 16px 0 0; padding: 0; gap: 16px; }
+    .card { border: none; padding: 8px 0; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="monogram">RM</div>
+    <div>
+      <h1>Reily Repai Maringai</h1>
+      <div class="role">Head of Procurement &nbsp;·&nbsp; Quantity Surveyor</div>
+      <div class="loc">Kuala Lumpur, Malaysia &nbsp;·&nbsp; Originally from Kapit, Sarawak</div>
+      <div class="header-links">
+        <!-- TODO: replace with your real email and LinkedIn URL -->
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- Optional: upload your CV as cv.pdf to the repository and keep this link -->
+        <a href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <aside>
+    <section class="card">
+      <h2>Professional Credentials</h2>
+      <ul class="list-plain">
+        <li>
+          <div class="item-title">Provisional Quantity Surveyor (PvQS)</div>
+          <div class="item-sub">Board of Quantity Surveyors Malaysia (BQSM)</div>
+        </li>
+        <li>
+          <div class="item-title">Graduate Member (GradRISM)</div>
+          <div class="item-sub">Royal Institution of Surveyors Malaysia</div>
+        </li>
+        <li>
+          <div class="item-title">CIDB Green Card</div>
+          <div class="item-sub">Construction Industry Development Board</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+      <ul class="list-plain">
+        <li>
+          <div class="item-title">MSc Engineering Management</div>
+          <div class="item-sub">Universiti Malaysia Sarawak (UNIMAS) · 2023</div>
+        </li>
+        <li>
+          <div class="item-title">BSc (Hons) Quantity Surveying</div>
+          <div class="item-sub">Universiti Teknologi MARA (UiTM) · 2019</div>
+        </li>
+        <li>
+          <div class="item-title">Diploma in Quantity Surveying</div>
+          <div class="item-sub">Universiti Teknologi MARA (UiTM) · 2017</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Core Expertise</h2>
+      <div class="tags">
+        <span>Procurement Strategy</span>
+        <span>Procurement Governance</span>
+        <span>Policies &amp; SOPs</span>
+        <span>Tendering &amp; Evaluation</span>
+        <span>Contract Management</span>
+        <span>Variation Orders</span>
+        <span>Vendor Management</span>
+        <span>Cost Management</span>
+        <span>Procurement Reporting &amp; BI</span>
+        <span>Stakeholder Management</span>
+      </div>
+    </section>
+  </aside>
+
+  <div class="content">
+    <section class="card">
+      <h2>Profile</h2>
+      <p>
+        Procurement and contracts professional with a quantity surveying background and experience across
+        consultancy, public infrastructure and commercial property development. Currently Head of Procurement
+        at Mulia Property Development, leading procurement for Exchange 106 at Tun Razak Exchange (TRX),
+        Kuala Lumpur, and reporting directly to the CEO.
+      </p>
+      <p>
+        Built the company's procurement function from the ground up: the framework, standard operating
+        procedures, governance structures and reporting tools. Focused on transparent, well-governed
+        procurement that delivers value and stands up to scrutiny.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Experience</h2>
+
+      <div class="job current">
+        <div class="job-head">
+          <div>
+            <h3>Head of Procurement</h3>
+            <div class="org">Mulia Property Development · Kuala Lumpur</div>
+          </div>
+          <div class="dates">Mar 2025 – Present</div>
+        </div>
+        <ul>
+          <li>Lead the procurement function for Exchange 106 at Tun Razak Exchange (TRX), reporting directly to the CEO.</li>
+          <li>Built the procurement framework, SOPs and governance structures from scratch, including the Procurement Guidelines &amp; Procedures Manual.</li>
+          <li>Developed procurement reporting tools and a live procurement management dashboard for management visibility.</li>
+          <li>Manage tenders, vendor evaluations, contract variations and commercial reviews for building operations and enhancement works.</li>
+          <li>Built and lead the procurement team.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div>
+            <h3>Senior Quantity Surveyor, Procurement &amp; Contracts</h3>
+            <div class="org">Sarawak Metro · Kuching</div>
+          </div>
+          <div class="dates">Apr 2021 – Feb 2025</div>
+        </div>
+        <ul>
+          <li>Procurement and contracts for Sarawak's urban transit development.</li>
+          <li>Supported the Ministry of Transport Sarawak.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div>
+            <h3>Quantity Surveyor</h3>
+            <div class="org">Opus Consultants</div>
+          </div>
+          <div class="dates">Mar 2019 – Mar 2021</div>
+        </div>
+        <ul>
+          <li>Quantity surveying consultancy services.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div>
+            <h3>QA/QC Engineer</h3>
+            <div class="org">Cipta Technology</div>
+          </div>
+          <div class="dates">Jan 2019 – Mar 2019</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Speaking</h2>
+      <ul class="list-plain">
+        <li>
+          <div class="item-title">Keynote Speaker, Procurement Congress</div>
+          <div class="item-sub">Kuala Lumpur · August 2026</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Leadership &amp; Community</h2>
+      <ul class="list-plain">
+        <li>
+          <div class="item-title">Founder, Upper Rajang Youth Club (URYC)</div>
+          <div class="item-sub">A non-partisan NGO focused on youth and human capital development in the Upper Rajang region.</div>
+        </li>
+        <li>
+          <div class="item-title">Vice President, Sarawak Dayak Graduate Association (SDGA)</div>
+          <div class="item-sub">Supports graduate development and opportunity for Sarawak's Dayak community.</div>
+        </li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  © 2026 Reily Repai Maringai
+</footer>
+
+</body>
+</html>
